@@ -14,9 +14,9 @@ It provides a structured way to manage:
 
   Bookings that link customers to specific events and menu choices
 
-### The database is built using MySQL and follows best practices for normalization, scalability, and data integrity.
+## The database is built using MySQL
 
-## Installation & Setup
+### Installation & Setup
 1. Open MySQL
 2. Run the SQL file 'catering_booking.sql'
 3. The database will create all tables
